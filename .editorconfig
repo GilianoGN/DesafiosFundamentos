@@ -1,0 +1,13 @@
+[*.cs]
+
+# CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+dotnet_diagnostic.CS8600.severity = silent
+
+# CA1862: Use as sobrecargas do método 'StringComparison' para realizar comparações de strings que não diferenciam maiúsculas de minúsculas
+dotnet_diagnostic.CA1862.severity = silent
+
+# CS8602: Desreferência de uma referência possivelmente nula.
+dotnet_diagnostic.CS8602.severity = silent
+
+# CS8604: Possível argumento de referência nula.
+dotnet_diagnostic.CS8604.severity = silent
